@@ -1,0 +1,31 @@
+/* Learn how to open vsc from termianl
+types of css and there conncetion
+types of selector-->element,class and id 
+ */
+ 
+ /* body{
+        background-color:cornflowerblue;
+        text-align:center;
+        color:white;
+         font-family: "Google Sans", sans-serif;
+         font-weight:400px;
+         font-style:normal;
+        font-optical-sizing: auto;
+    }
+ */
+body{
+    text-align: center;
+    color:brown;
+}
+.header{
+    color:rgb(123,234,360);
+    text-align:center;
+}
+#header{
+    color:red;
+    font-size:100px;
+}
+.img{
+    text-align:left;
+    border-radius:50%;
+}
